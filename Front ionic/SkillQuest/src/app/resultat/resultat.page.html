@@ -1,0 +1,24 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title  class="ion-text-center">Quiz Resultat</ion-title>
+  </ion-toolbar>
+</ion-header>
+<div *ngIf="resultat.length === 0">
+  <h2 class="ion-text-center">No Resultat Found</h2>
+</div>
+
+<ion-content>
+  <ion-card *ngFor="let res of resultat">
+    <ion-card-header>
+      <ion-card-title>Chapter: {{ res.chapiter.name }}</ion-card-title>
+    </ion-card-header>
+  
+    <ion-card-content>
+      <p><strong>Result:</strong> {{ res.resultat }}%</p>
+      <p><strong>Date:</strong> {{ res.date | date: 'short' }}</p> <!-- Optional: Format the date -->
+    </ion-card-content>
+  </ion-card>
+  
+
+  <ion-button (click)="navigateToHome()" style=" display: block; margin : auto; margin-top: 30px;  color: white;" size="large">Go Back to Home</ion-button>
+</ion-content>

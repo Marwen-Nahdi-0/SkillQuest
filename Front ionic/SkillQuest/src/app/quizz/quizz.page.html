@@ -1,0 +1,57 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title class="ion-text-center">Quiz</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <div class="video-container">
+    <video controls
+       
+        src="../../assets/Introduction to Angular - Learning Angular (Part 1).mp4"
+        type="video/mp4"
+      >
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <ion-list>
+    <ion-item *ngFor="let question of quiz">
+      <ion-label>{{ question.question }}</ion-label>
+      <ion-radio-group
+        (ionChange)="selectAnswer(question._id, $event.detail.value)"
+      >
+        <ion-item>
+          <ion-label>{{ question.sugg1 }}</ion-label>
+          <ion-radio slot="start" [value]="question.sugg1"></ion-radio>
+        </ion-item>
+        <ion-item>
+          <ion-label>{{ question.sugg2 }}</ion-label>
+          <ion-radio slot="start" [value]="question.sugg2"></ion-radio>
+        </ion-item>
+        <ion-item>
+          <ion-label>{{ question.sugg3 }}</ion-label>
+          <ion-radio slot="start" [value]="question.sugg3"></ion-radio>
+        </ion-item>
+      </ion-radio-group>
+    </ion-item>
+  </ion-list>
+
+  <ion-button
+    style="display: block; margin: 60px auto; margin-top: 10px; color: white"
+    size="large"
+    (click)="submitQuiz()"
+    >send</ion-button
+  >
+</ion-content>
+
+<style>
+  .video-container {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  video {
+    width: 100%;
+    height: auto;
+  }
+</style>

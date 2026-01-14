@@ -1,0 +1,21 @@
+
+
+<ion-content class="ion-padding">
+  
+
+  <h1 class="ion-text-center" style="margin-top: 50px; ">Email Verification</h1>
+  <ion-img
+  style="width: 200px; height: 200px; margin: auto;"
+    src="../../assets/New message-cuate.png"
+    alt="The Wisconsin State Capitol building in Madison, WI at night"
+  ></ion-img>
+  <h2>Enter Verification Code</h2>
+  <p>Please check your email for the verification code and enter it below:</p>
+
+  <ion-item style="border-radius: 20px ; " >
+    <ion-label position="floating">Verification Code</ion-label>
+    <ion-input style="margin: 10px 0 10px 0;" type="text" [(ngModel)]="verificationCode"></ion-input>
+  </ion-item>
+
+  <ion-button style=" display: block; margin : auto; margin-top: 30px;  color: white;" size="large"  (click)="submitVerificationCode()">Send</ion-button>
+</ion-content>

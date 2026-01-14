@@ -1,0 +1,40 @@
+<ion-content [fullscreen]="true" style="display: flex;
+  align-items: center;
+  justify-content: center;">
+  <h1 class="ion-text-center" style="margin-top: 50px; ">Sign Up</h1>
+  <ion-img
+  style="width: 200px; height: 200px; margin: auto;"
+    src="../../assets/Sign up-pana.png"
+    alt="The Wisconsin State Capitol building in Madison, WI at night"
+  ></ion-img>
+
+  <div style="width: fit-content; margin: auto; ">
+    <ion-item style="border-radius: 20px 20px 0 0; display: flex;
+    justify-content: center; ">
+      <ion-input style="margin:  10px 0 10px 0;" [(ngModel)]="user.email" label="Email" placeholder="Enter Your Email"></ion-input>
+    </ion-item>
+
+    <ion-item style=" display: flex;
+    justify-content: center; ">
+      <ion-input style="margin:  10px 0 10px 0;" [(ngModel)]="user.name" label="Name" placeholder="Enter Your Name"></ion-input>
+    </ion-item>
+
+    <ion-item style=" display: flex;
+    justify-content: center; ">
+      <ion-input style="margin:  10px 0 10px 0;" [(ngModel)]="user.classe" label="Classe" placeholder="Enter Your Classe"></ion-input>
+    </ion-item>
+
+    <ion-item style=" display: flex;
+    justify-content: center; ">
+      <ion-input style="margin:  10px 0 10px 0;" label="University" [(ngModel)]="user.university" placeholder="Enter Your University"></ion-input>
+    </ion-item>
+
+    <ion-item style="border-radius: 0 0 20px 20px ; ">
+      <ion-input style="margin: 10px 0 10px 0;" label="Password " [(ngModel)]="user.password" type="password" value=""></ion-input>
+    </ion-item>
+
+  </div>
+  
+  <ion-button (click)="sendmail()"  style=" display: block; margin : auto; margin-top: 30px;  color: white;" size="large"  >Sign Up</ion-button>
+
+</ion-content>

@@ -1,0 +1,18 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title class="ion-text-center">Chapters</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <ion-list lines="full">
+    <ion-item
+      *ngFor="let chapiter of chapiters"
+      style="margin: 10px auto; padding-left: 10px"
+      class="ion-text-center"
+      (click)="goToquizz(chapiter._id)"
+    >
+      {{ chapiter.name }}
+    </ion-item>
+  </ion-list>
+</ion-content>

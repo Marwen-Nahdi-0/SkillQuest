@@ -1,0 +1,30 @@
+<ion-content [fullscreen]="true" style="display: flex;
+  align-items: center;
+  justify-content: center;">
+  <h1 class="ion-text-center" style="margin-top: 50px; ">Sign In</h1>
+  <ion-img
+  style="width: 200px; height: 200px; margin: auto;"
+    src="../../assets/Mobile login-bro.png"
+    alt="The Wisconsin State Capitol building in Madison, WI at night"
+  ></ion-img>
+
+  <div style="width: fit-content; margin: auto; ">
+    <ion-item style="border-radius: 20px 20px 0 0; display: flex;
+    justify-content: center; ">
+      <ion-input style="margin:  10px 0 10px 0;" label="Email" [(ngModel)]="email" placeholder="Enter Your Email"></ion-input>
+    </ion-item>
+
+    <ion-item style="border-radius: 0 0 20px 20px ; ">
+      <ion-input style="margin: 10px 0 10px 0;" label="Password " [(ngModel)]="password" type="password" value=""></ion-input>
+    </ion-item>
+
+  </div>
+  
+  <ion-button id="SignIn" (click)="[signIn(),showLoading()] " style=" display: block; margin : auto; margin-top: 30px;  color: white;" size="large"  >Sign In</ion-button>
+  <div *ngIf="isLoading" class="custom-loading-overlay">
+    <img src="../../assets/skillquest-high-resolution-logo-white-transparent (2).png" class="logo-spinner" alt="Loading..." />
+    
+  </div>
+   <div class="ion-text-center"><h6>Don't have an account? </h6> <h6 style="color: #1F3A93;" routerLink="/signup"> Sign up.</h6></div> 
+
+</ion-content>

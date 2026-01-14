@@ -1,0 +1,7 @@
+{
+  "name": "SkillQuest",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
